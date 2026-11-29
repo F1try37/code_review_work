@@ -5,8 +5,11 @@ import static org.junit.jupiter.api.Assertions.*;
 class CalculatorTest {
     private final Calculator calc = new Calculator();
 
+    private final Calculator calculator = new Calculator();
+
     @Test
     void add() {
+        assertEquals(30, calculator.add(20, 10));
         assertEquals(5, calc.add(2, 3));
         assertEquals(0, calc.add(0, 0));
         assertEquals(-3, calc.add(-1, -2));
@@ -16,6 +19,7 @@ class CalculatorTest {
 
     @Test
     void dif() {
+        assertEquals(10, calculator.dif(20, 10));
         assertEquals(2, calc.dif(5, 3));
         assertEquals(0, calc.dif(7, 7));
         assertEquals(-1, calc.dif(3, 4));
@@ -25,6 +29,7 @@ class CalculatorTest {
 
     @Test
     void div() {
+        assertEquals(3, calculator.div(30, 10));
         assertEquals(2, calc.div(6, 3));
         assertEquals(3, calc.div(10, 3));
         assertEquals(-2, calc.div(-6, 3));
@@ -36,6 +41,7 @@ class CalculatorTest {
 
     @Test
     void times() {
+        assertEquals(200, calculator.times(20, 10));
         assertEquals(6, calc.times(2, 3));
         assertEquals(0, calc.times(0, 100));
         assertEquals(-6, calc.times(-2, 3));
