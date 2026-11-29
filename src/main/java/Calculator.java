@@ -12,6 +12,6 @@ public class Calculator {
         return a * b;
     }
     public int solver(){
-        dif(div(add(20,10), times(5,2)), 2)
+        dif(div(add(20,10), times(5,2)), 2);
     }
 }
